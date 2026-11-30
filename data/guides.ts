@@ -42,6 +42,74 @@ export type Guide = {
 
 export const guides: Guide[] = [
   {
+    slug: "islamabad-to-skardu-by-road",
+    title: "Islamabad to Skardu by road",
+    h1: "Islamabad to Skardu by road: route, days needed and best car",
+    metaTitle: "Islamabad to Skardu by Road: Route, Days & Car",
+    metaDescription: "Plan the road trip from Islamabad to Skardu: the Karakoram Highway and Skardu road route, days to allow, best season and which SUV or van to hire with a driver from SLC.",
+    published: "2026-11-30",
+    updated: "2026-11-30",
+    image: "/images/cities/hunza.webp",
+    answer: "Skardu is reached from Islamabad in two long driving days, usually with a night near Besham or Chilas. The route follows the Karakoram Highway towards Gilgit, then turns off along the Indus gorge road to Skardu. Allow five to seven days in total. An SUV such as a Toyota Prado or Fortuner, with a driver experienced on mountain roads, is the usual choice.",
+    sections: [
+      {
+        heading: "How many days do you need?",
+        paragraphs: [
+          "The drive is long and slow because of mountain sections, checkposts, roadworks and landslide delays, so most people split it over two days each way. To enjoy Skardu rather than just reach it, plan five to seven days from Islamabad.",
+        ],
+        bullets: [
+          "Day 1: Islamabad to an overnight stop near Besham or Chilas",
+          "Day 2: on along the Indus to Skardu",
+          "Days 3 to 5: Skardu town, Shangrila and Kachura lakes, and Shigar valley",
+          "Final days: the return drive, again over two days",
+        ],
+      },
+      {
+        heading: "Which route do you take?",
+        paragraphs: [
+          "Most trips leave Islamabad on the Karakoram Highway (KKH) via Hasan Abdal, Abbottabad and Mansehra, then follow the Indus through Besham, Dasu and Chilas. Before Gilgit, the road to Skardu branches off and follows the Indus gorge. Abbottabad is a natural first break, and our Abbottabad page covers pickups there if you join from the Hazara side.",
+          "In summer, some travellers use the Babusar Pass or the Astore road instead, and Deosai National Park is a famous detour. These are seasonal routes, and conditions change, so check the current situation before you travel and ask your driver to confirm the plan the day before.",
+        ],
+      },
+      {
+        heading: "When is the best time to go?",
+        paragraphs: [
+          "Late spring to early autumn is the usual window, when roads are open and the valleys are green. In winter, snow and cold can close mountain roads and Deosai is not accessible, so check conditions and add spare days if you travel then. Peak summer weekends and public holidays bring heavy traffic and full hotels, so book early.",
+        ],
+      },
+      {
+        heading: "Which car is best for Skardu?",
+        paragraphs: [
+          "Much of the route is paved, but it is long, with steep climbs, rockfall areas and rough stretches. An SUV with good ground clearance is more comfortable than a sedan on a trip like this. Our tour page recommends a Toyota Prado or Fortuner, and a Hiace for groups.",
+          "The Prado is rented with a driver only. The Fortuner seats seven with room for luggage. For a larger group with plenty of bags, the Hiace Grand Cabin carries everyone in one vehicle.",
+        ],
+      },
+      {
+        heading: "How booking with a driver works",
+        paragraphs: [
+          "Send your dates, number of passengers, pickup city and the places you want to see on WhatsApp. We reply with a fixed quote for the whole trip. Prices for Skardu tours are not listed on the website, so they are quoted on WhatsApp.",
+        ],
+        bullets: [
+          "Outstation rates include the driver's stay and meals",
+          "Fuel and tolls are quoted separately",
+          "The itinerary is flexible, so you can add stops or extra nights",
+          "The same car and driver stay with you for the whole trip",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Is Skardu further than Hunza from Islamabad?", a: "Both are reached over two long days, and the final stretch to Skardu is a separate road off the Karakoram Highway. Many travellers combine the two in one longer trip. Tell us your list on WhatsApp and we will quote it." },
+      { q: "Can I visit Deosai on the way?", a: "Deosai is a seasonal high plateau, usually reachable only in the warmer months. Ask your driver about current road conditions before you plan it into the itinerary." },
+      { q: "Can we start the trip from Lahore or Peshawar?", a: "Yes. We pick up from any city we serve, and the quote reflects the distance. Send your starting city on WhatsApp." },
+      { q: "Should I take a Hiace or an SUV for a family of eight?", a: "A Fortuner or Prado seats seven, so a family of eight or more is usually more comfortable in a Hiace Grand Cabin, which has room for luggage as well." },
+    ],
+    related: {
+      cars: ["toyota-prado", "toyota-fortuner", "toyota-hiace"],
+      locations: ["islamabad", "abbottabad"],
+      services: ["tour-packages", "car-rental-with-driver"],
+    },
+  },
+  {
     slug: "islamabad-to-hunza-road-trip",
     title: "Islamabad to Hunza road trip",
     h1: "Islamabad to Hunza road trip: route, days needed and best car",
