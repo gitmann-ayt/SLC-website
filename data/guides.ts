@@ -42,6 +42,74 @@ export type Guide = {
 
 export const guides: Guide[] = [
   {
+    slug: "islamabad-to-naran-kaghan-by-car",
+    title: "Islamabad to Naran and Kaghan by car",
+    h1: "Islamabad to Naran and Kaghan by car: route, season and which car",
+    metaTitle: "Islamabad to Naran & Kaghan by Car: Route & Season",
+    metaDescription: "How to drive from Islamabad to Naran and Kaghan: the route, travel time, best season and which SUV or van to hire with a driver from SLC Car Rental Services.",
+    published: "2026-12-07",
+    updated: "2026-12-07",
+    image: "/images/cities/abbottabad.webp",
+    answer: "Naran is about 6 to 7 hours from Islamabad by car, via the Hazara Motorway, Abbottabad, Mansehra and Balakot, and then up the Kaghan valley. The road is usually open from late spring to early autumn; winter snow and landslides can close it. A Toyota Fortuner or Prado with an experienced driver is the usual choice, or a Hiace for groups.",
+    sections: [
+      {
+        heading: "How long does the drive take?",
+        paragraphs: [
+          "From Islamabad, Naran is typically a 6 to 7 hour drive, and from Abbottabad it is about 4 to 5 hours. The last part of the road climbs through the valley and is slow, and weekend and holiday traffic in summer can add a lot. Start early so you arrive in daylight.",
+        ],
+        bullets: [
+          "Islamabad to Abbottabad (Hazara Motorway): 2–2.5 hr",
+          "Abbottabad to Mansehra: 40–50 min",
+          "Abbottabad to Naran: 4–5 hr",
+          "Islamabad to Naran: 6–7 hr in total, depending on traffic and stops",
+        ],
+      },
+      {
+        heading: "Which route do you take?",
+        paragraphs: [
+          "Most trips leave Islamabad on the Hazara Motorway to Abbottabad, continue to Mansehra, then turn off the Karakoram Highway towards Balakot, where the Kaghan valley begins. From there the road follows the Kunhar river up through Kaghan to Naran. Many travellers break the journey at Abbottabad or Balakot for food and prayers.",
+          "Saiful Muluk Lake and Lalazar are the usual day trips from Naran. The road beyond Naran, including Babusar Pass, is seasonal and conditions change, so check the current situation before you travel and ask your driver to confirm the plan the day before.",
+        ],
+      },
+      {
+        heading: "When is the best time to go?",
+        paragraphs: [
+          "Late spring to early autumn is the usual window, when the valley is open and green. In winter, snow and landslides can close the road, and some hotels in the valley shut. Peak summer weekends and public holidays are crowded, with long queues and full hotels, so book your car and stay early or travel on weekdays.",
+        ],
+      },
+      {
+        heading: "Which car is best for Naran?",
+        paragraphs: [
+          "The road is paved, but it is steep in places and can have rough patches after rain or landslides. An SUV with good ground clearance is more comfortable than a sedan, and a driver who knows the valley takes the stress out of the climb. The Toyota Fortuner seats seven with room for luggage, and the Prado is rented with a driver only.",
+          "For a larger family or a group of friends, the Hiace Grand Cabin carries everyone and the bags in one vehicle.",
+        ],
+      },
+      {
+        heading: "How booking with a driver works",
+        paragraphs: [
+          "Send your dates, number of passengers, pickup city and the places you want to see on WhatsApp. We reply with a fixed quote for the whole trip. Prices for Naran and Kaghan tours are not listed on the website, so they are quoted on WhatsApp.",
+        ],
+        bullets: [
+          "Outstation rates include the driver's stay and meals",
+          "Fuel and tolls are quoted separately",
+          "The itinerary is flexible, so you can add stops or extra nights",
+          "The same car and driver stay with you for the whole trip",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Can I do Naran as a day trip from Islamabad?", a: "It is not practical. The drive alone is 6 to 7 hours each way, so a day trip would be spent almost entirely on the road. Plan at least one night, and two or three nights to see Saiful Muluk and the valley properly." },
+      { q: "Is Naran open all year?", a: "Not reliably. The valley is best visited from late spring to early autumn. In winter, snow and landslides can close the road, so check conditions before you leave." },
+      { q: "Can we start the trip from Lahore or Peshawar?", a: "Yes. We pick up from any city we serve, and the quote reflects the distance. Send your starting city on WhatsApp." },
+      { q: "Can we continue from Naran to Hunza?", a: "Some travellers do, usually in summer when the Babusar route is open, but conditions change. Tell us your plan on WhatsApp and we will advise on the best route for your dates." },
+    ],
+    related: {
+      cars: ["toyota-fortuner", "toyota-prado", "toyota-hiace"],
+      locations: ["islamabad", "abbottabad"],
+      services: ["tour-packages", "car-rental-with-driver"],
+    },
+  },
+  {
     slug: "islamabad-to-skardu-by-road",
     title: "Islamabad to Skardu by road",
     h1: "Islamabad to Skardu by road: route, days needed and best car",

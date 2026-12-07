@@ -10,7 +10,7 @@ Console job adds topics for searches the site gets seen for but has no page on.
 - [x] Islamabad to Lahore by car with driver: travel time, motorway, tolls and which car
 - [x] Islamabad to Hunza road trip: route, days needed, best car
 - [x] Islamabad to Skardu by road: route, days needed, best car
-- [ ] Islamabad to Naran and Kaghan by car: route, season, which car
+- [x] Islamabad to Naran and Kaghan by car: route, season, which car
 - [ ] Islamabad to Swat by car: route, travel time, best time to go
 - [ ] Self drive vs car with driver in Pakistan: cost, comfort, which to choose
 - [ ] Renting a car in Pakistan as a foreigner or overseas Pakistani
