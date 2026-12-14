@@ -42,6 +42,74 @@ export type Guide = {
 
 export const guides: Guide[] = [
   {
+    slug: "islamabad-to-swat-by-car",
+    title: "Islamabad to Swat by car",
+    h1: "Islamabad to Swat by car: route, travel time and best time to go",
+    metaTitle: "Islamabad to Swat by Car: Route, Time & Best Season",
+    metaDescription: "How to drive from Islamabad to Swat: the M-1 and Swat Motorway route, travel time to Mingora and Kalam, best season and which car to hire with a driver from SLC.",
+    published: "2026-12-14",
+    updated: "2026-12-14",
+    image: "/images/cities/peshawar.webp",
+    answer: "Swat (Mingora) is typically about 4.5 to 5.5 hours from Islamabad by car, via the M-1 motorway towards Peshawar and then the Swat Motorway towards Chakdara. Kalam is a further 2.5 to 3.5 hours up the valley. Late spring to early autumn is the most popular season. A sedan is fine to Mingora; an SUV is better for Kalam.",
+    sections: [
+      {
+        heading: "How long does the drive take?",
+        paragraphs: [
+          "From Islamabad, Mingora is typically a 4.5 to 5.5 hour drive, and Kalam is further up the valley on a slower, narrower road. Weekend and holiday traffic, checkposts and roadworks can add time, so start early and allow for meal and prayer stops.",
+        ],
+        bullets: [
+          "Islamabad to Peshawar (M-1): 2–2.5 hr",
+          "Peshawar to Swat (Mingora): 3–3.5 hr",
+          "Islamabad to Mingora: about 4.5–5.5 hr in total, depending on traffic and stops",
+          "Mingora to Kalam: about 2.5–3.5 hr",
+        ],
+      },
+      {
+        heading: "Which route do you take?",
+        paragraphs: [
+          "Most trips leave Islamabad on the M-1 motorway towards Peshawar, then branch off towards Swat and continue to Chakdara, where the valley begins. From Chakdara the road climbs to Mingora, then follows the Swat river north through Madyan and Bahrain to Kalam.",
+          "The motorway links and some sections of the valley road have changed in recent years, so check the current route and any closures before you travel, and ask your driver to confirm the plan the day before.",
+        ],
+      },
+      {
+        heading: "When is the best time to go?",
+        paragraphs: [
+          "Late spring to early autumn is the most popular window, when the upper valley is green and open. Summer weekends and public holidays are crowded, with slow traffic and full hotels, so travel on weekdays or book early. In winter the lower valley around Mingora is still reachable, but snow and cold can affect the road and services towards Kalam, so check conditions and allow extra time.",
+        ],
+      },
+      {
+        heading: "Which car is best for Swat?",
+        paragraphs: [
+          "To Mingora and the lower valley, a comfortable sedan such as the Toyota Corolla is enough. Beyond Madyan the road is narrower, and after rain it can be rough, so an SUV such as the Toyota Fortuner, with seven seats and good ground clearance, is more comfortable for Bahrain and Kalam.",
+          "For a larger family or a group of friends, the Hiace Grand Cabin carries everyone and the luggage in one vehicle.",
+        ],
+      },
+      {
+        heading: "How booking with a driver works",
+        paragraphs: [
+          "Send your dates, number of passengers, pickup city and the places you want to see on WhatsApp. We reply with a fixed quote for the whole trip. Prices for Swat tours are not listed on the website, so they are quoted on WhatsApp.",
+        ],
+        bullets: [
+          "Outstation rates include the driver's stay and meals",
+          "Fuel and tolls are quoted separately",
+          "The itinerary is flexible, so you can add stops or extra nights",
+          "The same car and driver stay with you for the whole trip",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Can I do Swat as a day trip from Islamabad?", a: "It is not practical. The drive alone is roughly 9 to 11 hours for the round trip to Mingora, and more to Kalam. Plan at least one night, and two or three nights to see the valley properly." },
+      { q: "Can we start the trip from Peshawar or Lahore?", a: "Yes. We pick up from any city we serve, and the quote reflects the distance. From Peshawar, Swat is about 3 to 3.5 hours. Send your starting city on WhatsApp." },
+      { q: "How many days should we plan for Swat and Kalam?", a: "Two to four nights is a comfortable plan for Mingora, Madyan, Bahrain and Kalam without spending every day in the car. Tell us your list when you ask for a quote." },
+      { q: "Do I need to check anything before travelling to Swat?", a: "Yes. Road, weather and any travel advisories can change, so check current conditions before you leave and ask your driver to confirm the plan the day before." },
+    ],
+    related: {
+      cars: ["toyota-fortuner", "toyota-corolla", "toyota-hiace"],
+      locations: ["islamabad", "peshawar"],
+      services: ["tour-packages", "car-rental-with-driver"],
+    },
+  },
+  {
     slug: "islamabad-to-naran-kaghan-by-car",
     title: "Islamabad to Naran and Kaghan by car",
     h1: "Islamabad to Naran and Kaghan by car: route, season and which car",
